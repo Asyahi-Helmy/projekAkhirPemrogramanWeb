@@ -206,8 +206,3 @@ SIAKAD_Final/
 - Hapus `public/setup.php` setelah Admin pertama berhasil dibuat.
 - Jangan mengimpor ulang `database/siakad.sql` pada database yang sudah berisi data.
 - Jika tampilan lama masih tersimpan di browser setelah pembaruan, lakukan hard refresh dengan `Ctrl + Shift + R`.
-
-## Repository
-
-Tambahkan tautan repository GitHub proyek pada bagian ini setelah repository dipublikasikan.
-
